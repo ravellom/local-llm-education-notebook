@@ -1,0 +1,17 @@
+# Temporales de Office y del sistema
+~$*
+*.tmp
+~WRL*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secretos, por si acaso
+.env
+*.key
+*.pem

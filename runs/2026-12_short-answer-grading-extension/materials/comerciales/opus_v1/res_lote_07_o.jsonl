@@ -1,0 +1,20 @@
+{"id": "test_ua-351", "veredicto": "correct", "justificacion": "The student predicts a clear mixture with nothing on the bottom and uses Mixture 3 as evidence, matching the reference that 3 spoons dissolve so 2 spoons will dissolve."}
+{"id": "test_ua-395", "veredicto": "correct", "justificacion": "The student explains the siren is meant to make people and cars aware so they get out of the way, which matches the reference 'so that people notice the sound'."}
+{"id": "test_ua-424", "veredicto": "correct", "justificacion": "Stating that uncovered items are colder than covered ones conveys the reference idea that water heats up more when covered."}
+{"id": "test_ua-107", "veredicto": "incorrect", "justificacion": "The student does not state that the mirror completes the image and makes the object appear whole, as the reference requires."}
+{"id": "test_ua-57", "veredicto": "incorrect", "justificacion": "The reference says to compare the amount of gas in each bag; the student's answer about carbohydrate and fat does not mention gas comparison."}
+{"id": "test_ua-132", "veredicto": "correct", "justificacion": "The student notes the topographic map shows elevation to choose the easiest route, matching the reference that it shows elevations and where the trail is steepest."}
+{"id": "test_ua-205", "veredicto": "incorrect", "justificacion": "The student claims the circuit is open, contradicting the reference that there is a complete circuit connecting the bulb to the battery."}
+{"id": "test_ua-213", "veredicto": "incorrect", "justificacion": "The student talks about on/off directions instead of the reference explanation of a complete circuit connecting the motor to the battery."}
+{"id": "test_ua-1", "veredicto": "correct", "justificacion": "The student says they let the water evaporate, matching the reference that the water was evaporated leaving the salt."}
+{"id": "test_ua-21", "veredicto": "incorrect", "justificacion": "'Move' is irrelevant; the reference requires putting acid on the rock and observing fizzing to identify calcite."}
+{"id": "test_ua-240", "veredicto": "incorrect", "justificacion": "The student only names a parallel circuit without explaining that each bulb has its own pathway to the battery, as the reference states."}
+{"id": "test_ua-161", "veredicto": "correct", "justificacion": "The student says if it is attracted it is iron and otherwise aluminum, matching the reference."}
+{"id": "test_ua-61", "veredicto": "incorrect", "justificacion": "The student answers no but does not give the reference evidence that the cookies produced less gas than the pure sugar."}
+{"id": "test_ua-511", "veredicto": "correct", "justificacion": "The student states the graph increases, consistent with the reference that the number of tree rings increases as time increases."}
+{"id": "test_ua-453", "veredicto": "incorrect", "justificacion": "The student mentions sunrise in the east and sunset in the west but does not explain that shadows point away from the Sun (west in the morning, east in the afternoon), and adds an irrelevant claim about the bus facing east."}
+{"id": "test_ua-154", "veredicto": "correct", "justificacion": "The student states that the farther the effort is from the fulcrum, the less effort is needed, matching the reference."}
+{"id": "test_ua-340", "veredicto": "incorrect", "justificacion": "The student says Mixture 5 is more concentrated, contradicting the reference that both concentrations are the same because both are saturated."}
+{"id": "test_ua-417", "veredicto": "correct", "justificacion": "Describing a heat sink as something heat sinks into conveys the reference idea of a material that absorbs heat."}
+{"id": "test_ua-369", "veredicto": "incorrect", "justificacion": "The student talks about loudness and does not state that shorter strings give higher pitch and longer strings lower pitch, as the reference requires."}
+{"id": "test_ua-493", "veredicto": "incorrect", "justificacion": "The student lists shelter in general but not a separate shelter for each lizard, which is the key point of the reference."}

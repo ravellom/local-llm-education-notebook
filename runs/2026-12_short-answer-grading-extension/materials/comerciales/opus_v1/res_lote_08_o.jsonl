@@ -1,0 +1,20 @@
+{"id": "test_ua-457", "veredicto": "incorrect", "justificacion": "The student says yes but never explains that black absorbs more heat and white reflects more heat, as the reference requires."}
+{"id": "test_ua-31", "veredicto": "incorrect", "justificacion": "The reference says the crystals match the shape of the alum crystals; the student only says it has some shapes, which is vague and does not identify the match."}
+{"id": "test_ua-360", "veredicto": "correct", "justificacion": "The student attributes the sound to vibration, matching the reference 'The rubber band vibrates.'"}
+{"id": "test_ua-334", "veredicto": "incorrect", "justificacion": "The student answers 'No', contradicting the reference 'Yes, they could both be correct', even though the reasoning about different solubilities is right."}
+{"id": "test_ua-517", "veredicto": "correct", "justificacion": "The student describes that more fertilizer increases the harvest up to a point and then too much decreases it, matching the reference's increase-then-decrease relationship."}
+{"id": "test_ua-73", "veredicto": "correct", "justificacion": "The student states that bubbling (gas production) means the food has acid, consistent with the reference that gas production indicates acid."}
+{"id": "test_ua-370", "veredicto": "correct", "justificacion": "The student states shorter strings give higher pitch and longer strings lower pitch, exactly as in the reference."}
+{"id": "test_ua-27", "veredicto": "incorrect", "justificacion": "The reference explains salt crystals are square and calcite crystals are needle-shaped; the student gives no description of the different shapes."}
+{"id": "test_ua-221", "veredicto": "incorrect", "justificacion": "The reference says the circuit does not include both contact points of the bulb holder; the student talks about hooking a wire to the motor's clip, which does not give this reason."}
+{"id": "test_ua-507", "veredicto": "incorrect", "justificacion": "The reference identifies the boat with 0 marbles as the standard; the student describes a trend instead of identifying the standard."}
+{"id": "test_ua-145", "veredicto": "correct", "justificacion": "The student gives 40 meters and explains each contour interval is 20 meters, matching the reference's 20 m plus 20 m reasoning."}
+{"id": "test_ua-435", "veredicto": "incorrect", "justificacion": "The reference explains that two variables were changed so effects cannot be attributed; the student only refers to the temperature values and misses this idea."}
+{"id": "test_ua-280", "veredicto": "correct", "justificacion": "The student explains the dissolved salt particles were small enough to pass and the sand particles too big, matching the reference."}
+{"id": "test_ua-41", "veredicto": "incorrect", "justificacion": "The reference states the harder coin will scratch the other; the student's answer is incoherent and does not express this idea."}
+{"id": "test_ua-76", "veredicto": "correct", "justificacion": "The student identifies Overly Orange and cites the fewest drops needed to turn clear, matching the reference."}
+{"id": "test_ua-446", "veredicto": "incorrect", "justificacion": "The student picks A but does not explain, as the reference requires, that the graph shows A heats and cools more quickly than B; the explanation is incomplete."}
+{"id": "test_ua-268", "veredicto": "incorrect", "justificacion": "The reference answer is degrees Celsius; the student answers 'a mass', which is wrong."}
+{"id": "test_ua-207", "veredicto": "incorrect", "justificacion": "The reference says there is a complete circuit connecting the bulb to the D-cell; the student merely restates that moving the switch lights the bulb without this explanation."}
+{"id": "test_ua-455", "veredicto": "incorrect", "justificacion": "The reference explains the Sun is in the east in the morning and the west in the afternoon so shadows point opposite ways; the student only says the Earth rotates, which is incomplete."}
+{"id": "test_ua-381", "veredicto": "correct", "justificacion": "The student says the pitch was higher, matching the reference 'When the string was shorter, the pitch was higher.'"}
