@@ -13,6 +13,7 @@ Cuaderno abierto de pruebas con modelos de IA que se ejecutan en equipos propios
 | Fecha | Corrida | Pregunta | Resumen |
 |---|---|---|---|
 | 2026-12 | [Corrección de respuestas cortas, ampliación](runs/2026-12_short-answer-grading-extension/README.es.md) | ¿Un corrector comercial también obedece la referencia del docente? | Todos los correctores probados, locales y comerciales, siguen la referencia. Un modelo de 12B en portátil iguala a Claude Opus 5.5 en esta tarea. |
+| 2026-12 | [¿Ayuda un prompt de corrección más permisivo?](runs/2026-12_prompt-effect-short-answer-grading/README.es.md) | Si el prompt acepta paráfrasis, ¿dejan los correctores de rechazar respuestas correctas? | Depende del modelo. Ayudó a Gemini, perjudicó a Gemma 12B y apenas cambió a Qwen. En Gemma E4B cambió respuestas correctas rechazadas por incorrectas aceptadas. |
 
 ## Cómo está organizado
 

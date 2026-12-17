@@ -13,6 +13,7 @@ An open notebook of preliminary runs testing AI models that run on local hardwar
 | Date | Run | Question | Summary |
 |---|---|---|---|
 | 2026-12 | [Short-answer grading, extension](runs/2026-12_short-answer-grading-extension/README.md) | Do commercial graders also follow the teacher's reference answer? | Every grader tested, local or commercial, follows the reference. A 12B model on a laptop matches Claude Opus 5.5 on this task. |
+| 2026-12 | [Does a more lenient grading prompt help?](runs/2026-12_prompt-effect-short-answer-grading/README.md) | If the prompt accepts rewording, do graders stop rejecting correct answers? | It depends on the model. It helped Gemini, hurt Gemma 12B and changed little in Qwen. In Gemma E4B it traded fewer rejected correct answers for more accepted incorrect ones. |
 
 ## Layout
 
